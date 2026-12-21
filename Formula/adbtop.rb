@@ -1,28 +1,28 @@
 class Adbtop < Formula
   desc "Live performance for Android apps over adb, in your terminal and your CI"
   homepage "https://github.com/aabolfazl/adbtop"
-  version "0.2.1"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/aabolfazl/adbtop/releases/download/v0.2.1/adbtop-aarch64-apple-darwin.tar.gz"
-      sha256 "908ff7077db71bf92498edcbb75ede4e3f63ae9896ca4d9e66254f7cfd94fd7f"
+      url "https://github.com/aabolfazl/adbtop/releases/download/v0.3.0/adbtop-aarch64-apple-darwin.tar.gz"
+      sha256 "c014a3e6d32e1317c92ced969f6e52541e9d5dacc8f68ecb29698fe5b4578dfd"
     end
     on_intel do
-      url "https://github.com/aabolfazl/adbtop/releases/download/v0.2.1/adbtop-x86_64-apple-darwin.tar.gz"
-      sha256 "434e08708007516b0baaa49a9895dc4c698ba56765bdf340c5f888f156dd8f94"
+      url "https://github.com/aabolfazl/adbtop/releases/download/v0.3.0/adbtop-x86_64-apple-darwin.tar.gz"
+      sha256 "d30ae2919463e948e2df02496da19189a11ae9f6380de2efa3a714c2cbd61b94"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/aabolfazl/adbtop/releases/download/v0.2.1/adbtop-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "2b26c8a678dd79a41c6630672b9d62a97f08788614a0e96733662a5d299a0c66"
+      url "https://github.com/aabolfazl/adbtop/releases/download/v0.3.0/adbtop-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "dea81cf8015aca53cb2ea62d0894b0ca529cd1c9bd33b410fc68800192ef977d"
     end
     on_intel do
-      url "https://github.com/aabolfazl/adbtop/releases/download/v0.2.1/adbtop-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c1aceb24756ca7b81f9e31d29a1b494f0e68da6a05a462970bcc9c85886eb27c"
+      url "https://github.com/aabolfazl/adbtop/releases/download/v0.3.0/adbtop-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "494f8dd0317f470ed77b8a61d770bd25c7e450143c7e1d0b33bf6ab015c4380e"
     end
   end
 
